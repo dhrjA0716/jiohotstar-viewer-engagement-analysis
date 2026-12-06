@@ -189,5 +189,5 @@ Data cleaning (missing values, duplicates, outliers, dtypes, mixed date/time for
 
 ## 11. About me
 
-**[Your Name]** – Data Science student at WsCube Tech
-🔗 [LinkedIn](https://www.linkedin.com/in/your-profile) · 💻 [GitHub](https://github.com/your-username) · ✉️ your-email@example.com
+**DHEERAJ MEGHWAL** – Data Science student at WsCube Tech
+🔗 [LinkedIn](www.linkedin.com/in/dheeraj-meghwal-b810a526a) · 💻 [GitHub](https://github.com/dhrjA0716) 
