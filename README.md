@@ -173,7 +173,7 @@ jiohotstar-viewer-engagement-analysis/
 ## 9. How to run it yourself
 
 ```bash
-git clone https://github.com/<your-username>/jiohotstar-viewer-engagement-analysis.git
+git clone https://github.com/dhrjA0716/jiohotstar-viewer-engagement-analysis.git
 cd jiohotstar-viewer-engagement-analysis
 python -m venv venv
 venv\Scripts\activate          # Windows   (Mac/Linux: source venv/bin/activate)
